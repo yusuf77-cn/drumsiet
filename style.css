@@ -1,0 +1,207 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.con{
+    background-color: #FFEE93;
+    /* height: 100vh; */
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+    padding: 10px 20px;
+}
+
+.navbar ul {
+    list-style-type: none;
+    display: flex;
+}
+
+.navbar li {
+    margin-top: 10px;
+    margin-right: 20px;
+    margin-bottom: 40px;
+    margin-left: 20px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: black;
+    font-family: 'Black Ops One', sans-serif;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: #FF5733;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+}
+
+.hero {
+    /* background-image: url('images/drumset hero.jpg'); */
+    /* background-size: cover; */
+    /* background-position: center; */
+    height: 400px;
+    /* display: flex; */
+    align-items: center;
+    justify-content: center;
+    color: black;
+    text-align: center;
+}
+.hero h1 {
+    font-size: 48px;
+    font-family: 'Black Ops One', sans-serif;
+    margin-bottom: 20px;
+
+}
+.hero p {
+    font-size: 24px;
+    font-family: 'Raleway', sans-serif;
+    margin-bottom: 30px;
+}
+ .btn {
+    background-color: black;
+    font-family: 'Black Ops One', sans-serif;
+    color: white;
+    clip-path: polygon(0 0,
+                400% 0,
+                100% 85%,
+                85% 100%,
+                0 100%);
+    padding: 10px 20px;
+    height: 10000px;
+    text-decoration: none;
+    font-weight: bold;
+    z-index: 2;
+
+       /* border-radius: 5px; */
+}
+ .btn:hover {
+    background-color: #FFEE93;
+    color: black;
+}
+.hero .row {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}   
+
+.hero-image img {
+    width: 60%;
+    height: 250px; 
+     object-fit: cover;
+     /* margin: 20px; */
+    clip-path: polygon(0 0,
+                400% 0,
+                100% 85%,
+                85% 100%,
+                0 100%);
+}
+
+
+.card {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    margin: 20px;
+    
+    text-align: center;
+    display: flex;
+}
+
+
+.card img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 10px 10px 0 0;
+}
+
+.card h3 {
+    font-family: 'Black Ops One', sans-serif;
+    margin: 15px 0;
+}
+
+.card p {
+    font-family: 'Raleway', sans-serif;
+    color: #555;
+}
+
+.card .btn {
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 10px;
+    display: inline-block;
+}
+
+.card .btn:hover {
+    background-color: #FFEE93;
+    color: black;
+}
+.card-item {
+clip-path: polygon(0 0,
+            100% 0,
+            100% 85%,
+            85% 100%,
+            0 100%);
+    flex-direction: column;
+    align-items: center;
+    margin: 20px;
+}
+
+.marquee {
+    overflow: hidden;
+    background: #111;
+    color: white;
+}
+
+.marquee-track {
+    display: flex;
+    /* text-align: center; */
+    width: fit-content;
+    /* justify-content: space-between; */
+    animation: scroll 10s linear infinite;
+   
+}
+.marquee-track:hover {
+    animation-play-state: paused;
+    background: linear-gradient(red, green);
+}
+.marquee-items{
+    width: 300px;
+    height: 100px;
+    /* justify-content: space-between; */
+}
+/* .item {
+    padding: 0 40px;
+    font-size: 18px;
+    white-space: nowrap;
+} */
+
+@keyframes scroll {
+    0% {
+        transform: translateX(40%);
+    }
+
+    100% {
+        transform: translateX(-100%);
+    }
+}
+.footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
