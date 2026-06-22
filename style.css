@@ -205,3 +205,10 @@ clip-path: polygon(0 0,
     padding: 20px;
     margin-top: 20px;
 }
+
+@media min(800px) {
+    .navbar{
+        display:block;
+        
+    }
+}
